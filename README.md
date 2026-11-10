@@ -8,6 +8,7 @@ GitHub profile: https://github.com/rahulsuryvanshi810
 
 | # | Project | Domain | Tech | Started | GitHub | Local folder |
 |---|---------|--------|------|---------|--------|--------------|
+| 0 | **rahulsuryvanshi810.github.io** | Portfolio website | HTML, CSS, GitHub Pages | 2026-11-10 | [link](https://github.com/rahulsuryvanshi810/rahulsuryvanshi810.github.io) · [live](https://rahulsuryvanshi810.github.io/) | `projects/GitHub-Projects/rahulsuryvanshi810.github.io` |
 | 1 | **bullscope** | BI / Data Analysis / Finance | Power BI (DAX, Power Query, TMDL), Tableau, Python (pandas, scikit-learn, yfinance), ECharts, GitHub Actions | 2026-10-24 | [link](https://github.com/rahulsuryvanshi810/bullscope) · [live](https://rahulsuryvanshi810.github.io/bullscope/) | `projects/GitHub-Projects/bullscope` |
 | 2 | **darkstore-pulse-bi** | BI / Data Analysis | Power BI (DAX, Power Query), Tableau (LOD), Python, Chart.js | 2026-10-20 | [link](https://github.com/rahulsuryvanshi810/darkstore-pulse-bi) · [live](https://rahulsuryvanshi810.github.io/darkstore-pulse-bi/) | `projects/GitHub-Projects/darkstore-pulse-bi` |
 | 3 | **customer-churn-prediction** | Machine Learning / Classification | Python, scikit-learn, pandas, matplotlib | 2026-10-19 | [link](https://github.com/rahulsuryvanshi810/customer-churn-prediction) | `projects/GitHub-Projects/customer-churn-prediction` |

@@ -19,12 +19,16 @@ Last updated: 2026-10-24
 | 10 | store-rating-platform | Full-stack web | ✅ Done, public | https://github.com/rahulsuryvanshi810/store-rating-platform | `C:\Users\Rahul\projects\GitHub-Projects\store-rating-platform` |
 | 11 | my-projects (this tracker) | Project list | ✅ Done, public | https://github.com/rahulsuryvanshi810/my-projects | `C:\Users\Rahul\projects\GitHub-Projects\my-projects` |
 | 12 | Profile README | GitHub profile | ✅ Done, public | https://github.com/rahulsuryvanshi810 | `C:\Users\Rahul\projects\GitHub-Projects\rahulsuryvanshi810` |
+| 13 | rahulsuryvanshi810.github.io | Portfolio website | ✅ Done, public, live | https://rahulsuryvanshi810.github.io/ | `C:\Users\Rahul\projects\GitHub-Projects\rahulsuryvanshi810.github.io` |
 
 All GitHub repos are downloaded in `C:\Users\Rahul\projects\GitHub-Projects` (Desktop shortcut: **My Projects**).
 
 Not uploaded (local only): `assignment6`, `assign6wad`, `golu-chiku-1hr`, `neon-galaxy-defender`, `neuro-racer` in `C:\Users\Rahul\projects\Local-Only-Projects`.
 
 ## Work log
+
+### 2026-11-10
+- [x] Built **portfolio website** (rahulsuryvanshi810.github.io): 5 data projects with screenshots, 2 software projects, skills, education, certifications, both resumes as downloads. Plain HTML/CSS, light and dark mode, works on phones.
 
 ### 2026-10-24
 - [x] Built **bullscope**: Indian stock market, F&O and mutual fund analytics. Real NSE/BSE prices (51 stocks, 11 indices, since Jan 2023) and 80 fund NAVs plus live search of any AMFI fund; 8-page web dashboard (buy/sell flow, option chain + strategy builder, fund screener, holdings and stakes, advisor); Power BI PBIP with 77 DAX measures; Tableau workbook; 8 tests; daily GitHub Actions refresh.
