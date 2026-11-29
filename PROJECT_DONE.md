@@ -1,31 +1,36 @@
 # Projects Done
 
 Every finished project, with where it lives and what was completed.
-Last updated: 2026-10-24
+Last updated: 2026-11-30
 
 ## Completed projects
 
 | # | Project | Type | Status | GitHub | On my PC |
 |---|---------|------|--------|--------|----------|
-| 1 | bullscope | BI / Finance analytics | ✅ Done, tests passing, live dashboard (.pbix/.twbx to add) | https://github.com/rahulsuryvanshi810/bullscope | `C:\Users\Rahul\projects\GitHub-Projects\bullscope` |
-| 2 | darkstore-pulse-bi | BI / Power BI + Tableau | ✅ Done, public, tests passing, live dashboard (.pbix/.twbx to add) | https://github.com/rahulsuryvanshi810/darkstore-pulse-bi | `C:\Users\Rahul\projects\GitHub-Projects\darkstore-pulse-bi` |
-| 3 | customer-churn-prediction | Machine Learning / Classification | ✅ Done, public, tests passing | https://github.com/rahulsuryvanshi810/customer-churn-prediction | `C:\Users\Rahul\projects\GitHub-Projects\customer-churn-prediction` |
-| 4 | music-store-sql-analysis | Data Analysis / SQL | ✅ Done, public, tests passing | https://github.com/rahulsuryvanshi810/music-store-sql-analysis | `C:\Users\Rahul\projects\GitHub-Projects\music-store-sql-analysis` |
-| 5 | uplift-targeting | Data Science / Causal ML | ✅ Done, public, tests passing | https://github.com/rahulsuryvanshi810/uplift-targeting | `C:\Users\Rahul\projects\GitHub-Projects\uplift-targeting` |
-| 6 | codesync | Full-stack / Real-time | ✅ Done, public | https://github.com/rahulsuryvanshi810/codesync | `C:\Users\Rahul\projects\GitHub-Projects\codesync` |
-| 7 | sentinel-gateway | Backend / Distributed systems | ✅ Done, public | https://github.com/rahulsuryvanshi810/sentinel-gateway | `C:\Users\Rahul\projects\GitHub-Projects\sentinel-gateway` |
-| 8 | llm-gateway | Backend / AI infrastructure | ✅ Done, public | https://github.com/rahulsuryvanshi810/llm-gateway | `C:\Users\Rahul\projects\GitHub-Projects\llm-gateway` |
-| 9 | llm-redteam | AI safety / Evaluation | ✅ Done, public | https://github.com/rahulsuryvanshi810/llm-redteam | `C:\Users\Rahul\projects\GitHub-Projects\llm-redteam` |
-| 10 | store-rating-platform | Full-stack web | ✅ Done, public | https://github.com/rahulsuryvanshi810/store-rating-platform | `C:\Users\Rahul\projects\GitHub-Projects\store-rating-platform` |
-| 11 | my-projects (this tracker) | Project list | ✅ Done, public | https://github.com/rahulsuryvanshi810/my-projects | `C:\Users\Rahul\projects\GitHub-Projects\my-projects` |
-| 12 | Profile README | GitHub profile | ✅ Done, public | https://github.com/rahulsuryvanshi810 | `C:\Users\Rahul\projects\GitHub-Projects\rahulsuryvanshi810` |
-| 13 | rahulsuryvanshi810.github.io | Portfolio website | ✅ Done, public, live | https://rahulsuryvanshi810.github.io/ | `C:\Users\Rahul\projects\GitHub-Projects\rahulsuryvanshi810.github.io` |
+| 1 | raktsetu | BI / Healthcare supply chain analytics | ✅ Done, public, 18 tests passing, live dashboard (.pbix to save) | https://github.com/rahulsuryvanshi810/raktsetu | `C:\Users\Rahul\projects\GitHub-Projects\raktsetu` |
+| 2 | bullscope | BI / Finance analytics | ✅ Done, tests passing, live dashboard (.pbix/.twbx to add) | https://github.com/rahulsuryvanshi810/bullscope | `C:\Users\Rahul\projects\GitHub-Projects\bullscope` |
+| 3 | darkstore-pulse-bi | BI / Power BI + Tableau | ✅ Done, public, tests passing, live dashboard (.pbix/.twbx to add) | https://github.com/rahulsuryvanshi810/darkstore-pulse-bi | `C:\Users\Rahul\projects\GitHub-Projects\darkstore-pulse-bi` |
+| 4 | customer-churn-prediction | Machine Learning / Classification | ✅ Done, public, tests passing | https://github.com/rahulsuryvanshi810/customer-churn-prediction | `C:\Users\Rahul\projects\GitHub-Projects\customer-churn-prediction` |
+| 5 | music-store-sql-analysis | Data Analysis / SQL | ✅ Done, public, tests passing | https://github.com/rahulsuryvanshi810/music-store-sql-analysis | `C:\Users\Rahul\projects\GitHub-Projects\music-store-sql-analysis` |
+| 6 | uplift-targeting | Data Science / Causal ML | ✅ Done, public, tests passing | https://github.com/rahulsuryvanshi810/uplift-targeting | `C:\Users\Rahul\projects\GitHub-Projects\uplift-targeting` |
+| 7 | codesync | Full-stack / Real-time | ✅ Done, public | https://github.com/rahulsuryvanshi810/codesync | `C:\Users\Rahul\projects\GitHub-Projects\codesync` |
+| 8 | sentinel-gateway | Backend / Distributed systems | ✅ Done, public | https://github.com/rahulsuryvanshi810/sentinel-gateway | `C:\Users\Rahul\projects\GitHub-Projects\sentinel-gateway` |
+| 9 | llm-gateway | Backend / AI infrastructure | ✅ Done, public | https://github.com/rahulsuryvanshi810/llm-gateway | `C:\Users\Rahul\projects\GitHub-Projects\llm-gateway` |
+| 10 | llm-redteam | AI safety / Evaluation | ✅ Done, public | https://github.com/rahulsuryvanshi810/llm-redteam | `C:\Users\Rahul\projects\GitHub-Projects\llm-redteam` |
+| 11 | store-rating-platform | Full-stack web | ✅ Done, public | https://github.com/rahulsuryvanshi810/store-rating-platform | `C:\Users\Rahul\projects\GitHub-Projects\store-rating-platform` |
+| 12 | my-projects (this tracker) | Project list | ✅ Done, public | https://github.com/rahulsuryvanshi810/my-projects | `C:\Users\Rahul\projects\GitHub-Projects\my-projects` |
+| 13 | Profile README | GitHub profile | ✅ Done, public | https://github.com/rahulsuryvanshi810 | `C:\Users\Rahul\projects\GitHub-Projects\rahulsuryvanshi810` |
+| 14 | rahulsuryvanshi810.github.io | Portfolio website | ✅ Done, public, live | https://rahulsuryvanshi810.github.io/ | `C:\Users\Rahul\projects\GitHub-Projects\rahulsuryvanshi810.github.io` |
 
 All GitHub repos are downloaded in `C:\Users\Rahul\projects\GitHub-Projects` (Desktop shortcut: **My Projects**).
 
 Not uploaded (local only): `assignment6`, `assign6wad`, `golu-chiku-1hr`, `neon-galaxy-defender`, `neuro-racer` in `C:\Users\Rahul\projects\Local-Only-Projects`.
 
 ## Work log
+
+### 2026-11-30
+- [x] Built **raktsetu**: blood bank supply chain analytics for 10 blood centres and 40 hospitals in western Maharashtra. Rule-based data generator + day-by-day inventory engine (FEFO, ABO/Rh substitution, transfers, expiry), 15 SQL questions, Power BI PBIP (92 DAX measures, RLS, what-if, 6 pages; opens cleanly in Power BI Desktop), Tableau workbook, demand forecast with back-test, donor-return model + recall list, network-policy what-if (-26% short, -11% expired), 7-page live dashboard, 18 tests + CI.
+- [ ] Click Refresh in Power BI Desktop, save `RaktSetu.pbix` and screenshots; publish the Tableau workbook to Tableau Public.
 
 ### 2026-11-10
 - [x] Built **portfolio website** (rahulsuryvanshi810.github.io): 5 data projects with screenshots, 2 software projects, skills, education, certifications, both resumes as downloads. Plain HTML/CSS, light and dark mode, works on phones.
