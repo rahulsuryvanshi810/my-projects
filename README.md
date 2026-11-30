@@ -34,7 +34,7 @@ GitHub profile: https://github.com/rahulsuryvanshi810
 - **What I built:** Python generator + inventory engine + policy what-if; 15 SQL questions (CTEs, window functions); Power BI PBIP (17 tables, 34 relationships, 92 DAX measures, RLS role, safety-stock what-if, 6 pages); Tableau workbook (16 calcs, LOD, 3 parameters); demand forecast with back-test; donor-return model + recall list; nightly transfer plan; 7-page live web dashboard; 18 data-quality tests + CI.
 - **Headline results:** 88.8% fill rate while 63k units expired; platelet fill 54.5% in the dengue season yet 46% of Jan-Apr platelets expire; Rh-negative patients get 73% of red cells vs 92%; a networked transfer policy cuts units short by 26% and expiry by 11% with the same donations; a seasonal index beats ML for forecasting (WAPE 15% vs 21.6%).
 - **Resume bullet:** *Built RaktSetu, a blood bank supply-chain analytics project (Power BI with 92 DAX measures and RLS, SQL, Tableau, Python) tracing 345k blood units across 10 centres; showed shortage and wastage co-exist (88.8% fill, 63k units expired) and that a networked transfer policy cuts shortages by 26%.*
-- **TODO:** in Power BI Desktop click Refresh on the PBIP and save `RaktSetu.pbix` + screenshots; publish the Tableau workbook to Tableau Public.
+- **Done 2026-11-30:** Power BI report redesigned and verified in Power BI Desktop (6 page screenshots in the repo), LinkedIn post + carousel in `reports/linkedin/`. **TODO:** save `RaktSetu.pbix`, publish the Tableau workbook to Tableau Public, post on LinkedIn.
 
 ### 2. bullscope (Stock market, F&O and mutual fund analytics)
 **One line:** Which shares are being bought and sold, what the option chain says for the next expiry, and which mutual funds deserve a place in a portfolio.

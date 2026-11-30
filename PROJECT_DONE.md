@@ -30,7 +30,8 @@ Not uploaded (local only): `assignment6`, `assign6wad`, `golu-chiku-1hr`, `neon-
 
 ### 2026-11-30
 - [x] Built **raktsetu**: blood bank supply chain analytics for 10 blood centres and 40 hospitals in western Maharashtra. Rule-based data generator + day-by-day inventory engine (FEFO, ABO/Rh substitution, transfers, expiry), 15 SQL questions, Power BI PBIP (92 DAX measures, RLS, what-if, 6 pages; opens cleanly in Power BI Desktop), Tableau workbook, demand forecast with back-test, donor-return model + recall list, network-policy what-if (-26% short, -11% expired), 7-page live dashboard, 18 tests + CI.
-- [ ] Click Refresh in Power BI Desktop, save `RaktSetu.pbix` and screenshots; publish the Tableau workbook to Tableau Public.
+- [x] Power BI report redesigned (branded header, styled cards, conditional formatting), refreshed in Power BI Desktop, 6 page screenshots added; LinkedIn post text + 8-slide carousel PDF made.
+- [ ] Save `RaktSetu.pbix`; publish Tableau workbook to Tableau Public; post on LinkedIn.
 
 ### 2026-11-10
 - [x] Built **portfolio website** (rahulsuryvanshi810.github.io): 5 data projects with screenshots, 2 software projects, skills, education, certifications, both resumes as downloads. Plain HTML/CSS, light and dark mode, works on phones.
